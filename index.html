@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HL-93 Girder Live Load | সেতুর গার্ডারে লাইভ লোড</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>HL-93 Girder Live Load <small>সেতুর গার্ডারে লাইভ লোড</small></h1>
+<p>Moves the AASHTO LRFD HL-93 design truck, design tandem and lane load over simple or continuous spans using exact influence lines. Gives moment and shear envelopes, support reactions and interior-girder distribution factors. SI units. Learning tool.</p></header>
+<main>
+<section class="card"><h2>Girder line</h2>
+<div class="row"><label style="max-width:260px">Span lengths (m), comma separated<input id="spans" type="text" value="25, 35, 25" style="max-width:240px"></label><label>Dynamic allowance IM<input id="im" type="number" step="any" value="0.33"></label><label>Sections per span<input id="nper" type="number" step="1" value="10"></label></div>
+<p class="hint">One number gives a simple span. Continuous spans assume constant EI and simple supports. IM = 0.33 applies to the truck and tandem only, never to the lane load.</p>
+<h2>Distribution factor (interior girder, concrete deck on steel or concrete girders)</h2>
+<div class="row"><label>Girder spacing S (mm)<input id="S" type="number" step="any" value="2400"></label><label>Deck thickness ts (mm)<input id="ts" type="number" step="any" value="200"></label><label>Kg = n(I + A·eg²) (mm⁴)<input id="Kg" type="number" step="any" value="4e11"></label>
+<label>Design lanes<select id="lanes"><option value="2">2 or more</option><option value="1">1</option></select></label></div>
+<p class="hint">L in the distribution factor formulas is taken as the longest span. Leave S blank to see per-lane results only.</p>
+<button id="go" class="primary" type="button">Compute envelopes</button>
+<p id="err" class="err" role="alert"></p></section>
+<section class="card"><h2>Moment envelope (LL + IM)</h2><div class="legend"><span><i style="background:#1d4e89"></i>Max positive</span><span><i style="background:#c0392b"></i>Max negative</span></div><div id="pm"></div>
+<h2>Shear envelope (LL + IM)</h2><div id="pv"></div></section>
+<section class="card"><h2>Results / ফলাফল</h2><div id="res"><p class="hint">Press the button.</p></div></section>
+</main><footer>MIT · Heijahid · Live load only: add dead load, load factors and the code's limit states yourself.</footer>
+<script src="hl93.js"></script><script src="app.js"></script></body></html>

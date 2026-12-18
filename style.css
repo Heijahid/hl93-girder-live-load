@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{font-family:system-ui,"Noto Sans Bengali",sans-serif;margin:0;background:#f4f6f8;color:#1b2430}
+header,main,footer{max-width:900px;margin:0 auto;padding:12px 16px}header h1{margin:8px 0 4px;font-size:1.6rem}header small{font-weight:400;color:#556}
+.card{background:#fff;border-radius:10px;padding:16px;margin:12px 0;box-shadow:0 1px 3px #0002}
+h2{font-size:1.1rem;margin:14px 0 6px}h3{font-size:.95rem;margin:14px 0 4px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:8px 0}label{display:flex;flex-direction:column;font-size:.85rem;gap:2px}
+input,select{padding:6px;border:1px solid #bbc;border-radius:6px;font-size:1rem;width:100%;max-width:120px}select{max-width:230px}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{padding:4px;text-align:left}td input{max-width:90px}
+button{padding:7px 12px;border:1px solid #1d4e89;background:#fff;color:#1d4e89;border-radius:6px;cursor:pointer;font-size:.9rem}
+button.primary{background:#1d4e89;color:#fff;margin-top:12px;padding:10px 18px;font-size:1rem}.presets span{font-size:.85rem}
+.hint{font-size:.8rem;color:#556}.err{color:#b00020;font-weight:600}canvas{width:100%;display:block;background:#fcfdff;border:1px solid #dde}
+#summary table td,#summary table th{border-bottom:1px solid #eee}footer{font-size:.8rem;color:#667;text-align:center}
+svg.plot{width:100%;height:auto;display:block;background:#fcfdff;border:1px solid #dde;border-radius:6px}
+svg.plot text{font:11px system-ui,sans-serif;fill:#445}.ok{color:#1b7a3a;font-weight:600}.bad{color:#b00020;font-weight:600}
+.legend span{display:inline-block;margin-right:14px;font-size:.85rem}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:4px}
